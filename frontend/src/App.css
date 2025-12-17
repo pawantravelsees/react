@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  font-family: Roboto;
+}
+nav {
+  max-width: 1220px;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content {
+  min-width: 1180px;
+  max-width: max-content;
+  margin: auto;
+  padding: 16px;
+}
+
+input:focus-visible {
+  box-shadow: none !important;
+}
